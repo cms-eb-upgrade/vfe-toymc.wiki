@@ -7,8 +7,8 @@ Pileup and noise is also simulated. Noise includes correlation.
 Number of samples and sampling frequency (sampling step) should be specified.
 
 Instructions to run:  
-    > cd DataFrame  
-    > root -l   
-    [] .L ExamplesDataFrame.C+     
-    [] PlotSignalDigisIdeal()  
-    [] PrintSignalDigisReal()      
+`    > cd DataFrame`    
+`    > root -l`      
+`    [] .L ExamplesDataFrame.C+`       
+`    [] PlotSignalDigisIdeal()`    
+`    [] PrintSignalDigisReal()`        
